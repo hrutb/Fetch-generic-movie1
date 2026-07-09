@@ -1,0 +1,36 @@
+.spinner {
+   position: fixed;
+   top: 0;
+   left: 0;
+   height: 100%;
+   width: 100%;
+      background-color: rgba(255, 252, 252, 0.8);
+   display: flex;
+   justify-content: center;
+   align-items: center;
+} 
+
+
+
+.card-body figure img{ 
+           height: 400px;
+           width: 100%;
+          
+}
+
+
+
+
+footer{ 
+
+    background-color: black;
+    color: tomato;
+    height: 60px;
+    width: 100%;
+}
+
+.movieCard h4{ 
+         text-overflow: ellipsis;
+         white-space: nowrap;
+         overflow: hidden;
+}
